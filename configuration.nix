@@ -7,6 +7,6 @@
   nixpkgs.config.allowUnfree = true;
   nixpkgs.hostPlatform = "aarch64-darwin"; # use x86_64-darwin for Intel CPU
 
-  system.primaryUser = "jmatthewyoung";
+  system.primaryUser = "matthewyoung";
   system.stateVersion = 6;
 }

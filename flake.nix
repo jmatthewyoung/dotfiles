@@ -10,7 +10,7 @@
   };
 
   outputs = inputs@{ self, nix-darwin, nixpkgs }: {
-    darwinConfigurations."Matthews-MacBook" = nix-darwin.lib.darwinSystem {
+    darwinConfigurations."Matthews-MacBook-Pro" = nix-darwin.lib.darwinSystem {
       modules = [ ./configuration.nix ];
     };
   };
