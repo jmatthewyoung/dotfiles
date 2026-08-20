@@ -11,5 +11,3 @@ o.scrolloff = 16               -- keep cursor away from the screen edge
 o.undofile = true              -- persistent undo across sessions
 o.mouse = ''                   -- no mouse in nvim; also lets Herdr keep host mouse capture off so Escape isn't swallowed
 
-vim.keymap.set('v', '<', '<gv') --indent left, keep selection
-vim.keymap.set('v', '>', '>gv') --indent right, keep selection

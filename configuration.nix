@@ -38,9 +38,6 @@
       "com.apple.finder" = {
         ShowSidebar = true;
       };
-      NSGlobalDomain.NSUserKeyEquivalents = {
-        "Lock Screen" = "\uF716"; # F19
-      };
     };
     trackpad.Clicking = true;              # tap to click
   };
@@ -60,6 +57,7 @@
       "git"
       "azure-cli"
       "gh"
+      "pi-coding-agent"
     ];
     casks = [
       "wezterm"

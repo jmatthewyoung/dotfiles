@@ -1,0 +1,105 @@
+2026-08-20T15:32:20.665601Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2560 target=8192
+2026-08-20T15:32:20.666413Z  INFO herdr::api::server: api server listening path=/Users/matthewyoung/.config/herdr/herdr.sock
+2026-08-20T15:32:20.667109Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-20T15:32:20.679336Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-20T15:32:20.685800Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-20T15:32:20.687738Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=36342
+2026-08-20T15:32:20.688100Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-08-20T15:32:20.688111Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-20T15:32:20.688149Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-20T15:32:20.688172Z  INFO herdr::server::headless: created startup workspace cwd=/Users/matthewyoung/github/jmatthewyoung/dotfiles
+2026-08-20T15:32:20.688325Z  INFO herdr::server::headless: client protocol socket listening path=/Users/matthewyoung/.config/herdr/herdr-client.sock
+2026-08-20T15:32:20.688348Z  INFO herdr::server::headless: herdr server started api_socket=/Users/matthewyoung/.config/herdr/herdr.sock client_socket=/Users/matthewyoung/.config/herdr/herdr-client.sock
+2026-08-20T15:32:20.689481Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=36309
+2026-08-20T15:32:20.742423Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.8.2"
+2026-08-20T15:32:20.807265Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T15:32:20.833872Z  INFO herdr::update: auto-update check: v0.8.2 available through Homebrew, waiting for explicit install
+2026-08-20T15:32:20.834116Z  INFO herdr::server::headless: client connected client_id=2 cols=120 rows=36 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T15:32:25.696918Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:32:25.727739Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-20T15:32:30.731730Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:32:40.560120Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 130, signal: None }"
+2026-08-20T15:32:40.560371Z  INFO herdr::pane: pane session terminated pane=1 pid=36342 signal=Hangup
+2026-08-20T15:32:40.560826Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=35 cols=93 scrollback_limit_bytes=10000000
+2026-08-20T15:32:40.566355Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=36710
+2026-08-20T15:32:40.566678Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=2
+2026-08-20T15:32:40.566694Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-20T15:32:40.566711Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-20T15:32:41.894995Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-08-20T15:32:41.895203Z  INFO herdr::pane: pane session terminated pane=2 pid=36710 signal=Hangup
+2026-08-20T15:32:41.895331Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=35 cols=93 scrollback_limit_bytes=10000000
+2026-08-20T15:32:41.898959Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=36835
+2026-08-20T15:32:41.899184Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=3
+2026-08-20T15:32:41.899193Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-08-20T15:32:41.899205Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-08-20T15:32:45.968103Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-08-20T15:32:45.971518Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:32:45.993371Z  INFO herdr::pane: pane session terminated pane=3 pid=36835 signal=Hangup
+2026-08-20T15:32:45.994110Z  WARN herdr::app::actions: PaneDied for unknown pane pane=3
+2026-08-20T15:32:45.994302Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=35 cols=93 scrollback_limit_bytes=10000000
+2026-08-20T15:32:46.000335Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=36964
+2026-08-20T15:32:46.000755Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w4" pane_id=4
+2026-08-20T15:32:46.000768Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-08-20T15:32:46.000792Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-08-20T15:32:51.006483Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:32:58.580322Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-20T15:32:58.585372Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-20T15:33:02.141683Z  INFO herdr::server::headless: client connected client_id=4 cols=120 rows=36 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T15:33:08.161531Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=35 cols=93 scrollback_limit_bytes=10000000
+2026-08-20T15:33:08.167968Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=37193
+2026-08-20T15:33:08.168439Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-08-20T15:33:13.175793Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:33:34.566685Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=35 cols=93 scrollback_limit_bytes=10000000
+2026-08-20T15:33:34.573772Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=37396
+2026-08-20T15:33:34.574173Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-08-20T15:33:35.598853Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=35 cols=47 scrollback_limit_bytes=10000000
+2026-08-20T15:33:35.604110Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=37520
+2026-08-20T15:33:35.604471Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-08-20T15:33:36.832775Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=35 cols=47 scrollback_limit_bytes=10000000
+2026-08-20T15:33:36.839967Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=37637
+2026-08-20T15:33:36.840362Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-08-20T15:33:40.122752Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=9 rows=35 cols=47 scrollback_limit_bytes=10000000
+2026-08-20T15:33:40.128887Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=9 pid=37778
+2026-08-20T15:33:40.129374Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-08-20T15:33:45.137055Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:33:47.176259Z  INFO herdr::server::headless: client detach requested via keybind client_id=4
+2026-08-20T15:33:47.180069Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-08-20T15:33:48.980950Z  INFO herdr::server::headless: client connected client_id=6 cols=120 rows=36 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T15:33:50.592200Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=9 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:33:50.610451Z  INFO herdr::pane: pane session terminated pane=9 pid=37778 signal=Hangup
+2026-08-20T15:33:50.611021Z  WARN herdr::app::actions: PaneDied for unknown pane pane=9
+2026-08-20T15:33:51.331766Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:33:51.355473Z  INFO herdr::pane: pane session terminated pane=8 pid=37637 signal=Hangup
+2026-08-20T15:33:51.355839Z  WARN herdr::app::actions: PaneDied for unknown pane pane=8
+2026-08-20T15:33:51.831633Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:33:51.855989Z  INFO herdr::pane: pane session terminated pane=7 pid=37520 signal=Hangup
+2026-08-20T15:33:51.856858Z  WARN herdr::app::actions: PaneDied for unknown pane pane=7
+2026-08-20T15:33:52.438325Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:33:52.459490Z  INFO herdr::pane: pane session terminated pane=6 pid=37396 signal=Hangup
+2026-08-20T15:33:52.459966Z  WARN herdr::app::actions: PaneDied for unknown pane pane=6
+2026-08-20T15:33:53.257121Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:33:53.280141Z  INFO herdr::pane: pane session terminated pane=5 pid=37193 signal=Hangup
+2026-08-20T15:33:53.280675Z  WARN herdr::app::actions: PaneDied for unknown pane pane=5
+2026-08-20T15:33:54.677643Z  INFO herdr::server::headless: client detach requested via keybind client_id=6
+2026-08-20T15:33:54.681593Z  INFO herdr::server::headless: client disconnected client_id=6
+2026-08-20T15:33:58.285087Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:35:59.343664Z  INFO herdr::server::headless: client connected client_id=8 cols=120 rows=36 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T15:36:01.247845Z  INFO herdr::pane: agent changed pane=4 previous_agent=None agent=Some(Claude) process=claude pgid=Some(39189)
+2026-08-20T15:38:27.726690Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=10 rows=35 cols=93 scrollback_limit_bytes=10000000
+2026-08-20T15:38:27.733987Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=10 pid=39825
+2026-08-20T15:38:27.734436Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-08-20T15:38:32.741566Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:38:55.048257Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-08-20T15:39:00.057944Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:39:14.051780Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-08-20T15:39:18.177328Z  INFO herdr::server::headless: client detach requested via keybind client_id=8
+2026-08-20T15:39:18.180594Z  INFO herdr::server::headless: client disconnected client_id=8
+2026-08-20T15:39:19.056278Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:39:19.815903Z  INFO herdr::server::headless: client connected client_id=10 cols=120 rows=36 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T15:39:22.268539Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=10 status="ExitStatus { code: 1, signal: None }"
+2026-08-20T15:39:22.290014Z  INFO herdr::pane: pane session terminated pane=10 pid=39825 signal=Hangup
+2026-08-20T15:39:22.290717Z  WARN herdr::app::actions: PaneDied for unknown pane pane=10
+2026-08-20T15:39:27.297121Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/matthewyoung/.config/herdr/session.json workspaces=1
+2026-08-20T15:39:39.208428Z  INFO herdr::pane: agent changed pane=4 previous_agent=Some(Claude) agent=None pgid=Some(36964)
+2026-08-20T15:39:42.143681Z  INFO herdr::server::headless: client detach requested via keybind client_id=10
+2026-08-20T15:39:42.146513Z  INFO herdr::server::headless: client disconnected client_id=10
