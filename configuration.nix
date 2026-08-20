@@ -20,12 +20,28 @@
       _HIHideMenuBar = false;  # auto-hide the menu bar
       AppleShowAllExtensions = true;
     };
+    magicmouse = {
+      MouseButtonMode = "TwoButton";
+    };
     dock = {
       autohide = true;
       show-process-indicators = false;
-    }
+      show-recents = false;
+    };
+    finder = {
+      ShowStatusBar = true;
+      ShowPathbar = true;
+    };
     finder.FXPreferredViewStyle = "Nlsv";  # list view by default
     finder.CreateDesktop = false;          # clean desktop
+    CustomUserPreferences = {
+      "com.apple.finder" = {
+        ShowSidebar = true;
+      };
+      NSGlobalDomain.NSUserKeyEquivalents = {
+        "Lock Screen" = "\uF716"; # F19
+      };
+    };
     trackpad.Clicking = true;              # tap to click
   };
   nix-homebrew = {
@@ -41,11 +57,17 @@
     brews = [
       "herdr"
       "node"
+      "git"
+      "azure-cli"
+      "gh"
     ];
     casks = [
       "wezterm"
       "claude-code"
       "font-fira-code"
+      "git-credential-manager"
+      "dotnet-sdk"
+      "copilot-cli"
     ];
   };
 }
